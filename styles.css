@@ -29,3 +29,25 @@
 .education-block p{font-size:12px!important;line-height:2;color:var(--muted)}
 footer .wordmark .rc-symbol{width:34px;height:34px}
 @media(max-width:560px){.career-strip>div{flex-direction:column;gap:3px}.career-strip span{text-align:left}.brand-signature{margin-bottom:12px}}
+
+
+/* Refined RC identity: high-contrast monochrome wordmark + copper signature icon */
+:root{--ink:#111820;--paper:#f7f5ef;--clay:#bd6849;--olive:#7e8974}
+.wordmark{color:var(--ink);gap:12px;letter-spacing:2px;font-size:11px;font-weight:800}
+.wordmark span{color:inherit}
+.rc-symbol{width:43px;height:43px;color:var(--ink)}
+.rc-symbol path{stroke:currentColor}
+.brand-signature{gap:15px}
+.brand-signature .signature-monogram .rc-symbol{width:62px;height:62px;color:var(--ink)}
+.signature-icon{width:42px;height:42px;fill:none;stroke:var(--clay);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.brand-signature>span:last-child{padding-left:3px;border-left:1px solid var(--line);padding-top:4px;padding-bottom:4px}
+.discipline-mark{height:54px;margin-bottom:8px}
+.discipline-mark svg{width:44px;height:44px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.discipline-design .discipline-mark svg{stroke:var(--clay)}
+.discipline-photo .discipline-mark svg{stroke:var(--ink)}
+.discipline-interior .discipline-mark svg{stroke:var(--olive)}
+.discipline-journalism .discipline-mark svg{stroke:var(--clay)}
+.journal-panel .wordmark,.journal-panel .rc-symbol{color:var(--paper)}
+.journal-panel .signature-icon{stroke:var(--paper)}
+footer .wordmark{color:var(--ink)}
+@media(max-width:560px){.brand-signature .signature-monogram .rc-symbol{width:54px;height:54px}.signature-icon{width:36px;height:36px}}
