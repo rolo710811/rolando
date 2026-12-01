@@ -393,3 +393,6 @@ footer .wordmark .camera-aperture circle:last-child{fill:#f7f5ef!important}
  #home .brand-signature>span:last-child{font-size:8px!important;letter-spacing:1.2px!important;padding-left:10px!important}
  #journal .dark-brand-lockup>.rc-symbol{width:105px!important}
 }
+
+/* Iris negative space follows the surface: ivory on light backgrounds, ink on dark ones. */
+.rc-symbol .camera-aperture path:nth-of-type(2){fill:#f7f5ef}
