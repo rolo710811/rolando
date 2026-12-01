@@ -344,3 +344,52 @@ footer .wordmark .rc-symbol .camera-aperture circle:last-child{fill:#f7f5ef!impo
  #journal .journal-panel .dark-brand-lockup>.rc-symbol{width:120px!important;height:68px!important}
  footer .wordmark .rc-symbol{width:82px!important;height:48px!important}
 }
+
+
+/* FINAL RC IDENTITY — integrated lettermark, photographic iris and true surface contrast */
+.rc-symbol{display:block;flex:none;width:78px;height:auto;overflow:visible}
+.rc-symbol .mark-c,.rc-symbol .mark-r{fill:none;stroke:currentColor;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.rc-symbol .mark-swoosh{fill:none;stroke:#bd6849;stroke-width:2;stroke-linecap:round}
+.rc-symbol .camera-aperture circle{fill:none;stroke:#bd6849;stroke-width:1.8}
+.rc-symbol .camera-aperture path:nth-of-type(1){fill:#bd6849;stroke:none}
+.rc-symbol .camera-aperture path:nth-of-type(2){fill:var(--iris-cutout,#111820);stroke:none}
+.rc-symbol .camera-aperture circle:last-child{fill:var(--iris-core,#f7f5ef);stroke:none}
+
+/* Dark surfaces carry the ivory mark; light surfaces carry the ink mark. */
+.site-header{background:#111820!important;border-bottom:1px solid rgba(247,245,239,.2)!important}
+.site-header .wordmark,.site-header .wordmark span{color:#f7f5ef!important}
+.site-header .wordmark .rc-symbol{width:72px!important;height:auto!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;color:#f7f5ef!important}
+.site-header .wordmark .camera-aperture path:nth-of-type(2){fill:#111820!important}
+.site-header .wordmark .camera-aperture circle:last-child{fill:#f7f5ef!important}
+#home{background:#111820!important;color:#f7f5ef!important}
+#home .brand-signature{color:#f7f5ef!important;gap:17px!important}
+#home .brand-signature>.rc-symbol{width:150px!important;height:auto!important;color:#f7f5ef!important}
+#home .brand-signature .camera-aperture path:nth-of-type(2){fill:#111820!important}
+#home .brand-signature .camera-aperture circle:last-child{fill:#f7f5ef!important}
+#home .brand-signature>span:last-child{color:#f7f5ef!important;border-left:1px solid #bd6849!important}
+#home .eyebrow{color:#e0a087!important}
+#home h1,#home .hero-intro{color:#f7f5ef!important}
+#home h1 em{color:#e0a087!important}
+#home .hero-detail,#home .hero-index{color:#c4c8c5!important}
+#home .text-link{color:#f7f5ef!important}
+#journal .dark-brand-lockup{color:#f7f5ef!important}
+#journal .dark-brand-lockup>.rc-symbol{width:132px!important;height:auto!important;color:#f7f5ef!important}
+#journal .dark-brand-lockup .camera-aperture path:nth-of-type(2){fill:#111820!important}
+#journal .dark-brand-lockup .camera-aperture circle:last-child{fill:#f7f5ef!important}
+#journal .dark-brand-lockup span{color:#f7f5ef!important;border-left:1px solid #bd6849!important}
+footer{background:#111820!important;color:#f7f5ef!important;border-top:1px solid rgba(247,245,239,.2)!important}
+footer .wordmark,footer .wordmark span,footer p,footer a{color:#f7f5ef!important}
+footer .wordmark .rc-symbol{width:72px!important;height:auto!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;color:#f7f5ef!important}
+footer .wordmark .camera-aperture path:nth-of-type(2){fill:#111820!important}
+footer .wordmark .camera-aperture circle:last-child{fill:#f7f5ef!important}
+@media(max-width:850px){
+ .site-header .wordmark .rc-symbol{width:64px!important}
+ #home .brand-signature>.rc-symbol{width:125px!important}
+}
+@media(max-width:560px){
+ .site-header .wordmark .rc-symbol,footer .wordmark .rc-symbol{width:54px!important}
+ .site-header .wordmark span,footer .wordmark span{font-size:9px!important;letter-spacing:1.4px!important}
+ #home .brand-signature>.rc-symbol{width:105px!important}
+ #home .brand-signature>span:last-child{font-size:8px!important;letter-spacing:1.2px!important;padding-left:10px!important}
+ #journal .dark-brand-lockup>.rc-symbol{width:105px!important}
+}
