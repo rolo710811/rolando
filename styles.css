@@ -221,3 +221,82 @@ footer .wordmark svg path{stroke:#111820!important;fill:none!important;stroke-wi
  .dark-brand-lockup>.rc-symbol{width:105px;height:64px}
  .dark-brand-lockup span{font-size:10px;letter-spacing:1.6px;padding-left:12px}
 }
+
+
+/* GLOBAL EDITORIAL CONTRAST SYSTEM — clear light/dark section rhythm */
+:root{--ink:#111820;--paper:#f7f5ef;--clay:#bd6849;--olive:#7e8974}
+body{background:var(--paper);color:var(--ink)}
+.site-header{background:rgba(247,245,239,.97)!important;border-bottom:1px solid rgba(17,24,32,.16)!important}
+.site-header .wordmark{gap:12px!important}
+.site-header .wordmark .rc-symbol,footer .wordmark .rc-symbol{
+ width:88px!important;height:50px!important;max-width:none!important;
+ padding:0!important;border:0!important;border-radius:0!important;
+ background:transparent!important;color:#111820!important;overflow:visible!important
+}
+.site-header .wordmark .rc-symbol path,
+footer .wordmark .rc-symbol path{fill:none!important;stroke-width:8!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+.site-header .wordmark .rc-symbol .mark-main,
+.site-header .wordmark .rc-symbol .mark-c,
+footer .wordmark .rc-symbol .mark-main,
+footer .wordmark .rc-symbol .mark-c{stroke:#111820!important}
+.site-header .wordmark .rc-symbol .mark-swoosh,
+footer .wordmark .rc-symbol .mark-swoosh{stroke:#bd6849!important;stroke-width:2.6!important}
+.site-header .wordmark .rc-symbol .mark-aperture path:first-child,
+footer .wordmark .rc-symbol .mark-aperture path:first-child{fill:#bd6849!important;stroke:none!important}
+.site-header .wordmark .rc-symbol .mark-aperture path:last-child,
+footer .wordmark .rc-symbol .mark-aperture path:last-child{fill:#f7f5ef!important;stroke:none!important}
+.hero .brand-signature>.rc-symbol{width:158px!important;height:90px!important;max-width:none!important;color:#111820!important}
+.hero .brand-signature>.rc-symbol .mark-main,
+.hero .brand-signature>.rc-symbol .mark-c{stroke:#111820!important;stroke-width:8!important}
+.hero .brand-signature>.rc-symbol .mark-swoosh{stroke:#bd6849!important}
+.hero .brand-signature>.rc-symbol .mark-aperture path:first-child{fill:#bd6849!important}
+.hero .brand-signature>.rc-symbol .mark-aperture path:last-child{fill:#f7f5ef!important}
+.hero .brand-signature>span:last-child{color:#111820!important;border-color:#bd6849!important}
+
+/* Distinct section backgrounds */
+#home{background:#f7f5ef!important;color:#111820!important}
+#about{background:#111820!important;color:#f7f5ef!important;position:relative}
+#about .section-kicker,#about h2,#about p,#about .lead,#about .career-strip b,#about .career-strip span,#about .education-block h3,#about .education-block p,#about .facts strong,#about .facts span{color:#f7f5ef!important}
+#about .section-kicker{border-color:#bd6849!important}
+#about h2 em,#about a{color:#e0a087!important}
+#about .career-strip,#about .education-block{border-color:rgba(247,245,239,.25)!important}
+#about .facts{border-top:1px solid rgba(247,245,239,.28)!important}
+#disciplines{background:#f7f5ef!important;color:#111820!important}
+#work{background:#111820!important;color:#f7f5ef!important}
+#work .section-kicker,#work h2,#work h3,#work p,#work .work-note,#work .work-card span{color:#f7f5ef!important}
+#work .work-card{background:#1b2731!important;border:1px solid rgba(247,245,239,.22)!important}
+#work .work-card div{background:linear-gradient(transparent,rgba(17,24,32,.94))!important}
+#journal{background:#f7f5ef!important;color:#111820!important}
+#journal .section-kicker{color:#111820!important}
+#contact{background:#111820!important;color:#f7f5ef!important}
+#contact .section-kicker,#contact h2,#contact p,#contact .email-link,#contact .socials a{color:#f7f5ef!important}
+#contact h2 em{color:#e0a087!important}
+#contact .section-kicker{border-color:#bd6849!important}
+footer{background:#f7f5ef!important;color:#111820!important;border-top:1px solid rgba(17,24,32,.2)!important}
+footer p,footer a{color:#111820!important}
+
+/* Four discipline marks: large, legible and consistently styled */
+.discipline-grid .discipline-mark{width:82px!important;height:82px!important;padding:12px!important;display:grid!important;place-items:center!important;border:1.5px solid #bd6849!important;border-radius:50%!important;background:#fff!important;margin-bottom:22px!important}
+.discipline-grid .discipline-mark svg{display:block!important;width:56px!important;height:56px!important;fill:none!important;stroke-width:2.6!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+.discipline-design .discipline-mark svg{stroke:#bd6849!important}
+.discipline-photo .discipline-mark svg{stroke:#111820!important}
+.discipline-interior .discipline-mark svg{stroke:#7e8974!important}
+.discipline-journalism .discipline-mark svg{stroke:#bd6849!important}
+.discipline{border-top:1px solid rgba(17,24,32,.25)!important;padding-top:24px!important}
+#about .career-strip>div{border-color:rgba(247,245,239,.22)!important}
+#about .facts>div{border-color:rgba(247,245,239,.22)!important}
+#contact .socials a{border-color:rgba(247,245,239,.35)!important}
+#contact .socials a:hover{color:#e0a087!important}
+.journal-panel{background:#111820!important;color:#fff!important;border:1px solid #bd6849!important}
+.journal-panel .dark-brand-lockup>.rc-symbol{width:145px!important;height:82px!important;color:#fff!important;border:0!important;border-radius:0!important;padding:0!important}
+.journal-panel .dark-brand-lockup .mark-main,.journal-panel .dark-brand-lockup .mark-c{stroke:#fff!important}
+.journal-panel .dark-brand-lockup .mark-swoosh{stroke:#bd6849!important}
+.journal-panel .dark-brand-lockup .mark-aperture path:first-child{fill:#bd6849!important}
+.journal-panel .dark-brand-lockup .mark-aperture path:last-child{fill:#111820!important}
+@media(max-width:650px){
+ .site-header .wordmark .rc-symbol,footer .wordmark .rc-symbol{width:66px!important;height:40px!important}
+ .hero .brand-signature>.rc-symbol{width:116px!important;height:72px!important}
+ .discipline-grid .discipline-mark{width:72px!important;height:72px!important}
+ .discipline-grid .discipline-mark svg{width:48px!important;height:48px!important}
+ .journal-panel .dark-brand-lockup>.rc-symbol{width:110px!important;height:68px!important}
+}
