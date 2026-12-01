@@ -117,3 +117,41 @@ footer .wordmark span{font-size:11px;letter-spacing:2.2px;font-weight:800;color:
   .brand-signature .signature-icon{width:44px;height:44px}
   .discipline-mark{width:60px;height:60px}
 }
+
+
+/* FINAL HIGH-CONTRAST OVERRIDES — explicit colors for every brand surface */
+.site-header .wordmark,
+footer .wordmark{color:#111820!important}
+.site-header .wordmark span,
+footer .wordmark span{color:#111820!important}
+.site-header .wordmark svg,
+footer .wordmark svg{color:#111820!important;border:2px solid #bd6849!important;border-radius:50%!important;padding:4px!important;background:#f7f5ef!important}
+.site-header .wordmark svg path,
+footer .wordmark svg path{stroke:#111820!important;fill:none!important;stroke-width:7!important}
+.hero .brand-signature{color:#111820!important}
+.hero .brand-signature .signature-monogram{display:flex!important;align-items:center!important;justify-content:center!important;width:82px!important;height:82px!important;border:2px solid #bd6849!important;border-radius:50%!important;background:#f7f5ef!important}
+.hero .brand-signature .signature-monogram svg{width:68px!important;height:68px!important;color:#111820!important}
+.hero .brand-signature .signature-monogram svg path{stroke:#111820!important;fill:none!important;stroke-width:7!important}
+.hero .brand-signature .signature-icon{width:56px!important;height:56px!important;padding:7px!important;border:2px solid #bd6849!important;border-radius:50%!important;stroke:#bd6849!important;background:#f7f5ef!important}
+.hero .brand-signature>span:last-child{color:#111820!important;border-left:2px solid #bd6849!important}
+.discipline-grid .discipline-mark{width:70px!important;height:70px!important;display:flex!important;align-items:center!important;justify-content:center!important;border:2px solid #111820!important;border-radius:50%!important;background:#f7f5ef!important;padding:8px!important}
+.discipline-grid .discipline-mark svg{width:48px!important;height:48px!important;stroke-width:2.8!important;fill:none!important}
+.discipline-design .discipline-mark{border-color:#bd6849!important}
+.discipline-design .discipline-mark svg{stroke:#bd6849!important}
+.discipline-photo .discipline-mark{border-color:#111820!important}
+.discipline-photo .discipline-mark svg{stroke:#111820!important}
+.discipline-interior .discipline-mark{border-color:#7e8974!important}
+.discipline-interior .discipline-mark svg{stroke:#56634d!important}
+.discipline-journalism .discipline-mark{border-color:#bd6849!important}
+.discipline-journalism .discipline-mark svg{stroke:#bd6849!important}
+.journal-panel .dark-brand-lockup{color:#fff!important}
+.journal-panel .dark-brand-lockup .rc-symbol{color:#fff!important;border:2px solid #fff!important;border-radius:50%!important;padding:4px!important}
+.journal-panel .dark-brand-lockup .rc-symbol path{stroke:#fff!important;fill:none!important;stroke-width:7!important}
+.journal-panel .dark-brand-lockup .signature-icon{stroke:#fff!important;border:1.5px solid #fff!important;border-radius:50%!important;padding:5px!important}
+.journal-panel .dark-brand-lockup span{color:#fff!important}
+.journal-panel{background:#111820!important;color:#fff!important}
+@media(max-width:560px){
+.hero .brand-signature .signature-monogram{width:68px!important;height:68px!important}
+.hero .brand-signature .signature-monogram svg{width:56px!important;height:56px!important}
+.discipline-grid .discipline-mark{width:62px!important;height:62px!important}
+}
