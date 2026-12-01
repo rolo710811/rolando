@@ -300,3 +300,47 @@ footer p,footer a{color:#111820!important}
  .discipline-grid .discipline-mark svg{width:48px!important;height:48px!important}
  .journal-panel .dark-brand-lockup>.rc-symbol{width:110px!important;height:68px!important}
 }
+
+
+/* FINAL BRAND CORRECTION — approved RC monogram + separate camera-aperture symbol */
+.site-header{background:#111820!important;border-bottom:1px solid rgba(247,245,239,.2)!important}
+.site-header .wordmark,footer .wordmark{display:flex!important;align-items:center!important;gap:14px!important;color:#f7f5ef!important}
+.site-header .wordmark .rc-symbol,footer .wordmark .rc-symbol{display:block!important;width:124px!important;height:66px!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;color:#f7f5ef!important;overflow:visible!important}
+.site-header .wordmark .rc-symbol .mark-c,.site-header .wordmark .rc-symbol .mark-r,
+footer .wordmark .rc-symbol .mark-c,footer .wordmark .rc-symbol .mark-r{stroke:#f7f5ef!important;fill:none!important;stroke-width:7!important}
+.site-header .wordmark .rc-symbol .camera-aperture,
+footer .wordmark .rc-symbol .camera-aperture{display:block!important}
+.site-header .wordmark span,footer .wordmark span{color:#f7f5ef!important;font-size:11px!important;letter-spacing:2.2px!important;font-weight:800!important}
+#home{background:#111820!important;color:#f7f5ef!important}
+#home .brand-signature{display:flex!important;align-items:center!important;gap:20px!important;color:#f7f5ef!important;margin:0 0 30px!important}
+#home .brand-signature>.rc-symbol{width:178px!important;height:94px!important;max-width:none!important;color:#f7f5ef!important}
+#home .brand-signature .mark-c,#home .brand-signature .mark-r{stroke:#f7f5ef!important;fill:none!important;stroke-width:7!important}
+#home .brand-signature .camera-aperture{display:block!important}
+#home .brand-signature>span:last-child{color:#f7f5ef!important;border-left:1px solid #bd6849!important;padding:8px 0 8px 18px!important;font-size:10px!important;line-height:1.9!important;letter-spacing:2.2px!important;font-weight:800!important}
+#home .eyebrow{color:#e0a087!important}
+#home h1,#home .hero-intro{color:#f7f5ef!important}
+#home h1 em{color:#e0a087!important}
+#home .hero-detail,#home .hero-index{color:#c4c8c5!important}
+#home .text-link{color:#f7f5ef!important;border-color:#bd6849!important}
+#home .image-note{background:#bd6849!important;color:#111820!important}
+#home .hero-visual{border:1px solid rgba(247,245,239,.24)!important}
+#journal .journal-panel .dark-brand-lockup>.rc-symbol{width:160px!important;height:84px!important;color:#fff!important;border:0!important;border-radius:0!important;padding:0!important}
+#journal .journal-panel .dark-brand-lockup .mark-c,#journal .journal-panel .dark-brand-lockup .mark-r{stroke:#fff!important;fill:none!important;stroke-width:7!important}
+#journal .journal-panel .dark-brand-lockup .camera-aperture{display:block!important}
+#journal .journal-panel .dark-brand-lockup span{border-left:1px solid #bd6849!important;color:#fff!important}
+footer{background:#111820!important;color:#f7f5ef!important;border-top:1px solid rgba(247,245,239,.2)!important}
+footer p,footer a,footer .wordmark span{color:#f7f5ef!important}
+footer .wordmark .rc-symbol .camera-aperture circle:last-child{fill:#f7f5ef!important}
+@media(max-width:850px){
+ .site-header .wordmark .rc-symbol{width:104px!important;height:58px!important}
+ #home .brand-signature>.rc-symbol{width:150px!important;height:82px!important}
+}
+@media(max-width:560px){
+ .site-header .wordmark .rc-symbol{width:82px!important;height:48px!important}
+ .site-header .wordmark span,footer .wordmark span{font-size:9px!important;letter-spacing:1.4px!important}
+ #home .brand-signature{gap:12px!important}
+ #home .brand-signature>.rc-symbol{width:118px!important;height:68px!important}
+ #home .brand-signature>span:last-child{font-size:8px!important;letter-spacing:1.3px!important;padding-left:10px!important}
+ #journal .journal-panel .dark-brand-lockup>.rc-symbol{width:120px!important;height:68px!important}
+ footer .wordmark .rc-symbol{width:82px!important;height:48px!important}
+}
