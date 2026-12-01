@@ -51,3 +51,19 @@ footer .wordmark .rc-symbol{width:34px;height:34px}
 .journal-panel .signature-icon{stroke:var(--paper)}
 footer .wordmark{color:var(--ink)}
 @media(max-width:560px){.brand-signature .signature-monogram .rc-symbol{width:54px;height:54px}.signature-icon{width:36px;height:36px}}
+
+
+/* RC contrast rules and dark-surface signature lockup */
+.site-header,.hero,.intro,.work,.contact,footer{--brand-ink:#111820;--brand-paper:#f7f5ef}
+.wordmark,.wordmark .rc-symbol{color:var(--brand-ink)}
+.wordmark span{color:var(--brand-ink)}
+.brand-signature .rc-symbol{color:var(--brand-ink)}
+.brand-signature .signature-icon{stroke:var(--clay)}
+.dark-brand-lockup{display:flex;align-items:center;gap:13px;margin-bottom:28px;color:#f7f5ef}
+.dark-brand-lockup .rc-symbol{width:49px;height:49px;color:#f7f5ef}
+.dark-brand-lockup .signature-icon{width:37px;height:37px;fill:none;stroke:#f7f5ef;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dark-brand-lockup span{font-size:10px;letter-spacing:2px;font-weight:800}
+.journal-panel{background:#111820;color:#f7f5ef}
+.journal-panel h2 em{color:#bd6849}
+.journal-panel .eyebrow{color:#bd6849}
+@media(max-width:560px){.dark-brand-lockup .rc-symbol{width:43px;height:43px}}
